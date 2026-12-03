@@ -92,8 +92,8 @@ python tests/compare_si.py "Supplementary Material_2026.11.20.docx"
 
 ## Research data and citation / 数据与引用
 
-For the measurement assumptions and choice of thresholds, see manuscript §§2.3–2.4 and SI Tables S1–S2. The spacing, fitting window and segmentation affect the inferred angles. Please cite the manuscript below and record the Git commit used for your analysis.
+For the measurement assumptions and choice of thresholds, see the article §§2.3–2.4 and SI Tables S1–S2. The spacing, fitting window and segmentation affect the inferred angles. Please cite the article below and record the Git commit used for your analysis.
 
-测量假设与阈值选择见正文第 2.3–2.4 节和 SI 表 S1–S2。体素间距、拟合窗口和分割结果均会影响角度估计。欢迎引用以下稿件，并注明分析所用的 Git 提交号。[Research data on Figshare / 研究数据](https://figshare.com/articles/figure/3D_contact_angle_distribution_/30885293)
+测量假设与阈值选择见正文第 2.3–2.4 节和 SI 表 S1–S2。体素间距、拟合窗口和分割结果均会影响角度估计。欢迎引用以下论文，并注明分析所用的 Git 提交号。[Research data on Figshare / 研究数据](https://figshare.com/articles/figure/3D_contact_angle_distribution_/30885293)
 
-Zhenqi Guo, Feiyan Jin, Kun Wang, Yajuan Zhuang, Si Suo, Sergio Andres Galindo Torres, and Liang Lei. *Contact angle extraction with geometrical and morphological constraints in 3D porous media*. Unpublished manuscript.
+Guo, Z., Jin, F., Wang, K., Zhuang, Y., Suo, S., Galindo Torres, S. A., & Lei, L. (2026). Contact angle extraction with geometrical and morphological constraints in 3D porous media. *Advances in Water Resources*, 105580. [https://doi.org/10.1016/j.advwatres.2026.105580](https://doi.org/10.1016/j.advwatres.2026.105580)
